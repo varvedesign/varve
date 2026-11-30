@@ -9,7 +9,7 @@ repository.workspace = true
 
 [dependencies]
 varve-core = { path = "../varve-core" }
-taffy = { version = "0.15", features = [] }
+taffy = { version = "0.16", features = [] }
 serde = { version = "1", features = ["derive"] }
 
 [lints]
