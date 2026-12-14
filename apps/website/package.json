@@ -20,7 +20,7 @@
     "@fontsource-variable/ibm-plex-sans": "^5.3.0",
     "@varve/shared": "workspace:*",
     "@varve/ui": "workspace:*",
-    "astro": "~7.4.7"
+    "astro": "~7.5.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
