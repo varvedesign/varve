@@ -130,7 +130,7 @@ jobs:
           cache-dependency-path: pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
       - name: Install pinned advisory scanner (verified)
-        uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960
+        uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457
         with:
           tool: cargo-audit@0.22.2
           checksum: true
@@ -234,7 +234,7 @@ jobs:
         with:
           ref: ${{ needs.changes.outputs.commit_sha }}
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
         with:
           toolchain: 1.97.1
           components: rustfmt, clippy
@@ -272,18 +272,18 @@ jobs:
         with:
           ref: ${{ needs.changes.outputs.commit_sha }}
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
         with:
           toolchain: 1.97.1
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
       - name: Install just
-        uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960
+        uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457
         with:
           tool: just@1.54.0
       - name: WASM check
         run: just wasm-check
       - name: Install wasm-pack (pinned, verified)
-        uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960
+        uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457
         with:
           tool: wasm-pack@0.13.1
           checksum: true
@@ -676,7 +676,7 @@ jobs:
             libfontconfig1-dev libglib2.0-dev libsoup-3.0-dev \
             libgdk-pixbuf2.0-dev libcairo2-dev libpango1.0-dev \
             cmake pkg-config patchelf xvfb dbus-x11 at-spi2-core mesa-utils
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
         with:
           toolchain: 1.97.1
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
