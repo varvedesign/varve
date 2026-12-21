@@ -44,7 +44,7 @@ jobs:
           cache-dependency-path: pnpm-lock.yaml
 
       - name: Install just
-        uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960
+        uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c
         with:
           tool: just@1.54.0
 
